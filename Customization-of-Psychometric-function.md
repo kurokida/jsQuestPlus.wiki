@@ -56,6 +56,8 @@ plot(x2, y2, xlab = "Stimulus intensity", ylab = "Probabilities of correct respo
 
 In summary, the most important thing is to assume a suitable model (psychometric function) for your study and estimate its parameters. The model should then be proposed based on previous studies or preliminary observations. In the QUEST+ method, not only thresholds but also slope or shape parameters of the function can be estimated.
 
+See [a demonstration program](https://github.com/kurokida/jsQuestPlus/blob/main/demos/customize_psychometric_function.html).
+
 ## References
 
 - Watson, A. B. (2017). QUEST+: A general multidimensional Bayesian adaptive psychometric method. Journal of Vision, 17(3), 1–27. [https://doi.org/10.1167/17.3.10](https://doi.org/10.1167%2F17.3.10)
