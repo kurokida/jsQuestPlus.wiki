@@ -29,10 +29,11 @@ threshold = -20 # The value that researchers are usually most interested in
 x <- seq(-50, 0, by = 1)
 y <- weibull_func(x, threshold, slope, guess, lapse)
 # Note that this graph shows not "correct" but "incorrect" responses.
-plot(x, y, xlab = "Stimulus intensity", ylab = "probabilities of incorrect responses") 
+plot(x, y, xlab = "Stimulus intensity (dB)", ylab = "Probabilities of incorrect responses") 
 
 ```
-![image](https://github.com/kurokida/jsQuestPlus/assets/32691644/86015192-fe78-4cfe-8b62-e707e259a78f)
+
+![image](https://github.com/kurokida/jsQuestPlus/assets/32691644/b019e645-1801-4efa-95da-8c6433bbc913)
 
 This figure shows that it is reasonable to vary the intensity of the stimulus from -40 to 0 (units in dB). [The sample code](https://github.com/kurokida/jsQuestPlus/blob/main/demos/Example_1stim_1psy_2resp_Watson(2017).html
 ) is also set that way. In other words, it's not reasonable to use this weibull function if you want to vary the intensity of the stimulus from 0 to 1.
@@ -50,9 +51,10 @@ logistic_func <- function(stim, threshold, k) {
 }
 x2 <- seq(0, 1, by = 0.01)
 y2 <- logistic_func(x2, threshold, k)
-plot(x2, y2, xlab = "Stimulus intensity", ylab = "Probabilities of correct responses") 
+plot(x2, y2, xlab = "Stimulus intensity (arbitrary unints)", ylab = "Probabilities of correct responses") 
 ```
-![image](https://github.com/kurokida/jsQuestPlus/assets/32691644/7ef9bcca-5df7-4632-ac15-6208ddb98b05)
+
+![image](https://github.com/kurokida/jsQuestPlus/assets/32691644/f2574629-25c1-4477-983e-6deb18854a5c)
 
 In summary, the most important thing is to assume a suitable model (psychometric function) for your study and estimate its parameters. The model should then be proposed based on previous studies or preliminary observations. In the QUEST+ method, not only thresholds but also slope or shape parameters of the function can be estimated.
 
