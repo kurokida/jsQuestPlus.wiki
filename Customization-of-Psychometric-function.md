@@ -9,7 +9,7 @@ static weibull(stim, threshold, slope, guess, lapse) {
     }
 ```
 
-Watson and Pelli (1983) stated that "In the remainder of this paper, we will express intensity in decibels (dB), where 1dB is a factor of 10^(1/20)." (p. 116). Therefore, this function includes factorials of 10 and divisors of 20.
+Watson and Pelli (1983) stated that "In the remainder of this paper, we will express intensity in decibels (dB), where 1dB is a factor of 10^(1/20)." (p. 116). Therefore, this function includes power of 10 and divisors of 20.
 
 Now let's plot this function. I will show a R code here for convenience.
 
